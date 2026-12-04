@@ -309,7 +309,7 @@ select { cursor: pointer; }
 .band-in { padding: clamp(2.8rem, 6vw, 4.2rem) 0; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
 .band h2 { color: var(--band-ink); max-width: 22ch; }
 .band p { color: color-mix(in srgb, var(--band-ink) 72%, transparent); margin-top: .6rem; font-size: .95rem; max-width: 44ch; }
-.band .eyebrow { color: color-mix(in srgb, var(--band-ink) 60%, transparent); }
+.band .eyebrow { color: var(--band-ink); opacity: .68; }
 .band .btn-solid { background: var(--band-ink); color: var(--band-bg); }
 .band .btn-solid:hover { background: var(--accent); color: #fff; }
 
