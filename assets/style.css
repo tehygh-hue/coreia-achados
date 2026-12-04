@@ -15,6 +15,9 @@
   --celadon: #4c7763;
   --celadon-wash: #e2ece4;
   --gold: #9a7326;
+  --cap: #241f19;
+  --band-bg: #17180f;
+  --band-ink: #f7f3ec;
   --shadow: 0 1px 2px rgba(30, 26, 20, .04), 0 12px 32px -18px rgba(30, 26, 20, .28);
   --radius: 18px;
   --serif: "Instrument Serif", "Times New Roman", serif;
@@ -37,6 +40,9 @@
   --celadon: #83b79e;
   --celadon-wash: #1a2521;
   --gold: #d0a45a;
+  --cap: #070706;
+  --band-bg: #ece7db;
+  --band-ink: #14140f;
   --shadow: 0 1px 2px rgba(0, 0, 0, .5), 0 18px 40px -22px rgba(0, 0, 0, .9);
   color-scheme: dark;
 }
@@ -295,11 +301,12 @@ select { cursor: pointer; }
 
 /* ---------- CTA band ---------- */
 
-.band { background: var(--ink); color: var(--paper); }
+.band { background: var(--band-bg); color: var(--band-ink); }
 .band-in { padding: clamp(2.8rem, 6vw, 4.2rem) 0; display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
-.band h2 { color: var(--paper); max-width: 22ch; }
-.band p { color: color-mix(in srgb, var(--paper) 72%, transparent); margin-top: .6rem; font-size: .95rem; max-width: 44ch; }
-.band .btn-solid { background: var(--paper); color: var(--ink); }
+.band h2 { color: var(--band-ink); max-width: 22ch; }
+.band p { color: color-mix(in srgb, var(--band-ink) 72%, transparent); margin-top: .6rem; font-size: .95rem; max-width: 44ch; }
+.band .eyebrow { color: color-mix(in srgb, var(--band-ink) 60%, transparent); }
+.band .btn-solid { background: var(--band-ink); color: var(--band-bg); }
 .band .btn-solid:hover { background: var(--accent); color: #fff; }
 
 /* ---------- footer ---------- */
