@@ -211,7 +211,7 @@ p { margin: 0; }
     var(--paper-2);
   border-bottom: 1px solid var(--line);
 }
-.card-art svg { width: 58%; height: auto; max-height: 78%; }
+.card-art svg { width: 66%; height: auto; max-height: 84%; }
 .card-art svg [fill="var(--cap)"] { fill: color-mix(in srgb, var(--tone) 42%, #17140e); }
 .card-art svg [stroke="var(--cap)"] { stroke: color-mix(in srgb, var(--tone) 42%, #17140e); }
 .card-art .tag {
