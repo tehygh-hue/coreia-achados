@@ -1,0 +1,107 @@
+{
+  "updated": "2026-12-04",
+  "program": "AliExpress Portals",
+  "tracking": "Ship to = Brazil (links abrem na página pt-BR do produto para quem acessa do Brasil)",
+  "note": "affiliate_url vazio => o card mostra 'Link em breve' e não recebe clique. Para trocar de produto, gere um novo link no Portals Link Generator e substitua aqui; o HTML não precisa mudar.",
+  "products": [
+    {
+      "id": "protetor-solar-aqua",
+      "name_pt": "Protetor solar Aqua Sun Cream 70 g (1+1)",
+      "category": "beleza",
+      "product_url": "https://www.aliexpress.com/item/1005008158642983.html",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c4sbLPWp",
+      "metrics": { "rating": 4.7, "sold": 600, "ships_from": "Korea" },
+      "status": "live"
+    },
+    {
+      "id": "serum-mucina-caracol",
+      "name_pt": "Sérum de mucina de caracol 96%",
+      "category": "beleza",
+      "search_hint": "snail mucin 96 essence serum 100ml",
+      "affiliate_url": "",
+      "status": "pending"
+    },
+    {
+      "id": "espuma-centella",
+      "name_pt": "Espuma de limpeza com centella",
+      "category": "beleza",
+      "search_hint": "centella cleansing foam korean 150ml",
+      "affiliate_url": "",
+      "status": "pending"
+    },
+    {
+      "id": "cushion-glow",
+      "name_pt": "Cushion com acabamento glow",
+      "category": "beleza",
+      "search_hint": "korean cushion foundation glow refill",
+      "affiliate_url": "",
+      "status": "pending"
+    },
+    {
+      "id": "buldak-5",
+      "name_pt": "Macarrão Buldak, pack com 5",
+      "category": "comida",
+      "search_hint": "samyang buldak ramen 5 pack",
+      "affiliate_url": "",
+      "status": "pending"
+    },
+    {
+      "id": "tteokbokki-copo",
+      "name_pt": "Tteokbokki instantâneo em copo",
+      "category": "comida",
+      "search_hint": "tteokbokki cup instant rice cake",
+      "affiliate_url": "",
+      "status": "pending"
+    },
+    {
+      "id": "gochujang",
+      "name_pt": "Gochujang, pasta de pimenta fermentada",
+      "category": "comida",
+      "search_hint": "gochujang korean chili paste 500g",
+      "affiliate_url": "",
+      "status": "pending"
+    },
+    {
+      "id": "gim-temperado",
+      "name_pt": "Alga coreana temperada (gim), 12 pacotes",
+      "category": "comida",
+      "search_hint": "korean roasted seaweed snack 12 packs",
+      "affiliate_url": "",
+      "status": "pending"
+    },
+    {
+      "id": "cafe-maxim",
+      "name_pt": "Café instantâneo mix, 100 sachês",
+      "category": "comida",
+      "search_hint": "maxim mocha gold coffee mix 100 sticks",
+      "affiliate_url": "",
+      "status": "pending"
+    },
+    {
+      "id": "copo-termico",
+      "name_pt": "Copo térmico coreano de 900 ml",
+      "category": "casa",
+      "search_hint": "korean tumbler 900ml handle straw",
+      "affiliate_url": "",
+      "status": "pending"
+    },
+    {
+      "id": "panela-ramen",
+      "name_pt": "Kit 3 panelas de ramen em inox",
+      "category": "casa",
+      "product_url": "https://www.aliexpress.com/item/1005012968901341.html",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c2w6j4Z3",
+      "metrics": { "rating": 4.5, "sold": 33 },
+      "status": "live"
+    },
+    {
+      "id": "chapa-churrasco",
+      "name_pt": "Chapa coreana para churrasco",
+      "category": "casa",
+      "product_url": "https://www.aliexpress.com/item/1005010494343938.html",
+      "affiliate_url": "https://s.click.aliexpress.com/e/_c3i8GubR",
+      "metrics": { "rating": 4.4, "sold": 500 },
+      "status": "live"
+    }
+  ]
+}
