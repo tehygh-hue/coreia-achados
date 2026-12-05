@@ -130,7 +130,7 @@
 
   document.querySelectorAll('a.cta[data-product]').forEach(marcarPendente);
 
-  fetch('links.json', { cache: 'no-store' })
+  fetch(document.body.dataset.links || 'links.json', { cache: 'no-store' })
     .then(function (r) { if (!r.ok) throw new Error('links.json ' + r.status); return r.json(); })
     .then(aplicarLinks)
     .catch(function () { /* mantém "Link em breve" se o arquivo não carregar */ });
