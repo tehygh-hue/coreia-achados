@@ -2,7 +2,7 @@
   "updated": "2026-12-05",
   "program": "AliExpress Portals",
   "tracking": "Ship to = Brazil (links abrem na página pt-BR do produto para quem acessa do Brasil)",
-  "note": "affiliate_url vazio => o card mostra 'Link em breve' e não recebe clique. Para trocar de produto, gere um novo link no Portals Link Generator e substitua aqui; o HTML não precisa mudar. Os 5 cards de comida apontam para itens de cozinha/mesa coreanos: o AliExpress não envia alimentos para o Brasil (verificado em 2026-12-05), então não existe produto alimentício com frete para o Brasil.",
+  "note": "affiliate_url vazio => o card mostra 'Link em breve' e não recebe clique. Para trocar de produto, gere um novo link no Portals Link Generator e substitua aqui; o HTML não precisa mudar. Os 5 cards de comida apontam para itens de cozinha/mesa coreanos: o AliExpress não envia alimentos para o Brasil (verificado em 2026-12-05), então não existe produto alimentício com frete para o Brasil. Metadados de nota/vendas removidos (2026-12-14): não são verificáveis na página do vendedor.",
   "products": [
     {
       "id": "protetor-solar-aqua",
@@ -11,8 +11,6 @@
       "product_url": "https://www.aliexpress.com/item/1005008158642983.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4sbLPWp",
       "metrics": {
-        "rating": 4.7,
-        "sold": 600,
         "ships_from": "Korea"
       },
       "status": "active"
@@ -24,8 +22,6 @@
       "product_url": "https://www.aliexpress.com/item/1005013003735130.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2xskwYp",
       "metrics": {
-        "rating": 4.3,
-        "sold": 294,
         "price_brl": 49.94,
         "ships_from": "China"
       },
@@ -38,8 +34,6 @@
       "product_url": "https://www.aliexpress.com/item/1005012654817962.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2v1DuzL",
       "metrics": {
-        "rating": 4.6,
-        "sold": 434,
         "price_brl": 48.81,
         "ships_from": "China"
       },
@@ -52,8 +46,6 @@
       "product_url": "https://www.aliexpress.com/item/1005008141536681.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c37qetL7",
       "metrics": {
-        "rating": 4.7,
-        "sold": 1000,
         "price_brl": 15.63,
         "ships_from": "China"
       },
@@ -66,8 +58,6 @@
       "product_url": "https://www.aliexpress.com/item/1005007633930672.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4DHHMh3",
       "metrics": {
-        "rating": 4.6,
-        "sold": 800,
         "price_brl": 79.69,
         "ships_from": "China"
       },
@@ -80,8 +70,6 @@
       "product_url": "https://www.aliexpress.com/item/1005007107755490.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2Q5itIh",
       "metrics": {
-        "rating": 4.6,
-        "sold": 1000,
         "price_brl": 20.74,
         "ships_from": "China"
       },
@@ -94,8 +82,6 @@
       "product_url": "https://www.aliexpress.com/item/1005011538296911.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c4WJOgfB",
       "metrics": {
-        "rating": 4.5,
-        "sold": 161,
         "price_brl": 92.11,
         "ships_from": "China"
       },
@@ -108,8 +94,6 @@
       "product_url": "https://www.aliexpress.com/item/1005007534129585.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3GjbKwN",
       "metrics": {
-        "rating": 4.8,
-        "sold": 410,
         "price_brl": 15.85,
         "ships_from": "China"
       },
@@ -122,8 +106,6 @@
       "product_url": "https://www.aliexpress.com/item/1005006036367209.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c302ASBR",
       "metrics": {
-        "rating": 4.9,
-        "sold": 440,
         "price_brl": 63.51,
         "ships_from": "China"
       },
@@ -136,8 +118,6 @@
       "product_url": "https://www.aliexpress.com/item/1005008077702103.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c37XJvfF",
       "metrics": {
-        "rating": 4.9,
-        "sold": 233,
         "price_brl": 121.66,
         "ships_from": "China"
       },
@@ -149,10 +129,7 @@
       "category": "casa",
       "product_url": "https://www.aliexpress.com/item/1005012968901341.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c2w6j4Z3",
-      "metrics": {
-        "rating": 4.5,
-        "sold": 33
-      },
+      "metrics": {},
       "status": "active"
     },
     {
@@ -161,10 +138,7 @@
       "category": "casa",
       "product_url": "https://www.aliexpress.com/item/1005010494343938.html",
       "affiliate_url": "https://s.click.aliexpress.com/e/_c3i8GubR",
-      "metrics": {
-        "rating": 4.4,
-        "sold": 500
-      },
+      "metrics": {},
       "status": "active"
     }
   ]
